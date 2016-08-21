@@ -1,8 +1,8 @@
 Welcome to the SigmaPrototype wiki!
 
-
+https://developer.mozilla.org/en-US/Add-ons/WebExtensions
 # Roadmap
- * (browser_addon)[Make Browser add-on for Sigma]
+ * [Make Browser add-on for Sigma](browser_addon)
 
 ## The Sigma Model
  * Add Comments on Learning Resources
