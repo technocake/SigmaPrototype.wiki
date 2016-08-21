@@ -2,7 +2,7 @@ Welcome to the SigmaPrototype wiki!
 
 
 # Roadmap
- * Make Browser add-on for Sigma
+ * [browser_addon](Make Browser add-on for Sigma)
 
 ## The Sigma Model
  * Add Comments on Learning Resources
